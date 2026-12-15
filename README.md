@@ -1,18 +1,15 @@
 <div align="center">
 
-<img src="./assets/comic-cover.svg" alt="Aditya Prasad — comic cover" width="100%"/>
+<a href="https://github.com/theallmyti"><img src="./assets/stream-banner.svg" alt="Aditya Prasad — Now Streaming" width="100%"/></a>
 
-<a href="https://github.com/theallmyti?tab=repositories"><img src="./assets/comic-stats.svg" alt="Power stats" width="49%"/></a>
-<a href="https://github.com/theallmyti/personal-website"><img src="./assets/comic-ch1.svg" alt="Chapter 1" width="49%"/></a>
-<a href="https://github.com/theallmyti/Manga-Toshokan"><img src="./assets/comic-ch2.svg" alt="Chapter 2" width="49%"/></a>
-<a href="https://github.com/theallmyti/VaultDrop"><img src="./assets/comic-ch3.svg" alt="Chapter 3" width="49%"/></a>
+<a href="https://github.com/theallmyti?tab=repositories&sort=updated"><img src="./assets/stream-recent.svg" alt="Continue building — most recently updated repos" width="100%"/></a>
 
-### 💥 TO BE CONTINUED...
+<a href="https://github.com/theallmyti?tab=repositories&sort=stargazers"><img src="./assets/stream-top.svg" alt="Top on GitHub — ranked by stars" width="100%"/></a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-FFD23F?style=for-the-badge&logo=linkedin&logoColor=111)](https://www.linkedin.com/in/adityaprasad05)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF3D7F?style=for-the-badge&logo=safari&logoColor=white)](https://theallmyti.github.io/personal-website/)
-[![YouTube](https://img.shields.io/badge/YouTube-1FB6E8?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@theall_myti)
-[![Instagram](https://img.shields.io/badge/Instagram-FFD23F?style=for-the-badge&logo=instagram&logoColor=111)](https://www.instagram.com/theall_myti/)
-[![Email](https://img.shields.io/badge/Email-FF3D7F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adityapprrap@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-111a1e?style=for-the-badge&logo=linkedin&logoColor=F26B1D)](https://www.linkedin.com/in/adityaprasad05)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111a1e?style=for-the-badge&logo=safari&logoColor=F26B1D)](https://theallmyti.github.io/personal-website/)
+[![YouTube](https://img.shields.io/badge/YouTube-111a1e?style=for-the-badge&logo=youtube&logoColor=F26B1D)](https://www.youtube.com/@theall_myti)
+[![Instagram](https://img.shields.io/badge/Instagram-111a1e?style=for-the-badge&logo=instagram&logoColor=F26B1D)](https://www.instagram.com/theall_myti/)
+[![Email](https://img.shields.io/badge/Email-111a1e?style=for-the-badge&logo=gmail&logoColor=F26B1D)](mailto:adityapprrap@gmail.com)
 
 </div>
