@@ -9,6 +9,6 @@
 <text x="398" y="40" text-anchor="end" class="h" font-size="30" fill="#FF3D7F" stroke="#111" stroke-width="5" paint-order="stroke" transform="rotate(6 360 30)">WHAM!</text>
 <text x="26" y="100" class="h" font-size="46" fill="#fff" stroke="#111" stroke-width="7" paint-order="stroke" transform="skewX(-8)">VAULTDROP</text>
 <rect x="20" y="122" width="380" height="68" rx="34" fill="#fff" stroke="#111" stroke-width="3"/>
-<text x="34" y="150" class="b" font-size="15" fill="#111">Android app for downloading,</text><text x="34" y="172" class="b" font-size="15" fill="#111">bookmarking, and previewing</text>
+<text x="34" y="150" class="b" font-size="15" fill="#111">VaultDrop is an Android app for</text><text x="34" y="172" class="b" font-size="15" fill="#111">downloading, bookmarking, and preview...</text>
 <text x="26" y="228" class="h" font-size="22" fill="#111">★ 1 · KOTLIN</text>
 </svg>

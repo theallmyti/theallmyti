@@ -8,7 +8,7 @@
 <text x="16" y="28" class="h" font-size="20" fill="#111">CHAPTER 1</text>
 <text x="398" y="40" text-anchor="end" class="h" font-size="30" fill="#FF3D7F" stroke="#111" stroke-width="5" paint-order="stroke" transform="rotate(6 360 30)">ZAP!</text>
 <text x="26" y="100" class="h" font-size="34" fill="#fff" stroke="#111" stroke-width="7" paint-order="stroke" transform="skewX(-8)">PERSONAL-WEBSITE</text>
-<rect x="20" y="122" width="380" height="68" rx="34" fill="#fff" stroke="#111" stroke-width="3"/>
-<text x="34" y="150" class="b" font-size="15" fill="#111">My personal portfolio website and</text><text x="34" y="172" class="b" font-size="15" fill="#111">interactive resume</text>
+<rect x="20" y="122" width="380" height="46" rx="23" fill="#fff" stroke="#111" stroke-width="3"/>
+<text x="34" y="150" class="b" font-size="15" fill="#111">The is my personal website</text>
 <text x="26" y="228" class="h" font-size="22" fill="#111">★ 1 · TYPESCRIPT</text>
 </svg>
