@@ -11,7 +11,7 @@
 <text x="32" y="154" class="d" font-size="20" fill="#ffffff">TOSHOKAN-RELEASES</text>
 <rect x="20" y="174" width="194" height="4" rx="2" fill="#3a3f44"/>
 <rect x="20" y="174" width="194" height="4" rx="2" fill="#F26B1D"/>
-<text x="20" y="198" class="t bo" font-size="13" fill="#ffffff">S1:E1 · updated 3d ago</text>
+<text x="20" y="198" class="t bo" font-size="13" fill="#ffffff">S1:E1 · updated 4d ago</text>
 <text x="20" y="217" class="t" font-size="12" fill="#9aa4ab">Signed Toshokan app releases…</text>
 <clipPath id="cg1r"><rect x="228" y="56" width="194" height="112" rx="8"/></clipPath>
 <linearGradient id="g1r" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6a2bd9"/><stop offset="1" stop-color="#c2185b"/></linearGradient>
@@ -21,7 +21,7 @@
 <text x="240" y="154" class="d" font-size="34" fill="#ffffff">VITALS</text>
 <rect x="228" y="174" width="194" height="4" rx="2" fill="#3a3f44"/>
 <rect x="228" y="174" width="194" height="4" rx="2" fill="#F26B1D"/>
-<text x="228" y="198" class="t bo" font-size="13" fill="#ffffff">S1:E2 · updated 24d ago</text>
+<text x="228" y="198" class="t bo" font-size="13" fill="#ffffff">S1:E2 · updated 25d ago</text>
 <text x="228" y="217" class="t" font-size="12" fill="#9aa4ab">No description yet</text>
 <clipPath id="cg2r"><rect x="437" y="56" width="194" height="112" rx="8"/></clipPath>
 <linearGradient id="g2r" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8e1b3a"/><stop offset="1" stop-color="#d9480f"/></linearGradient>
@@ -31,7 +31,7 @@
 <text x="449" y="154" class="d" font-size="20" fill="#ffffff">COLD-MAIL-GENERATOR</text>
 <rect x="437" y="174" width="194" height="4" rx="2" fill="#3a3f44"/>
 <rect x="437" y="174" width="194" height="4" rx="2" fill="#F26B1D"/>
-<text x="437" y="198" class="t bo" font-size="13" fill="#ffffff">S1:E3 · updated 28d ago</text>
+<text x="437" y="198" class="t bo" font-size="13" fill="#ffffff">S1:E3 · updated 29d ago</text>
 <text x="437" y="217" class="t" font-size="12" fill="#9aa4ab">No description yet</text>
 <clipPath id="cg3r"><rect x="646" y="56" width="194" height="112" rx="8"/></clipPath>
 <linearGradient id="g3r" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c9a227"/><stop offset="1" stop-color="#d9480f"/></linearGradient>
@@ -41,6 +41,6 @@
 <text x="658" y="154" class="d" font-size="20" fill="#ffffff">FOCUSDRIFT-DETECTOR</text>
 <rect x="646" y="174" width="194" height="4" rx="2" fill="#3a3f44"/>
 <rect x="646" y="174" width="194" height="4" rx="2" fill="#F26B1D"/>
-<text x="646" y="198" class="t bo" font-size="13" fill="#ffffff">S1:E4 · updated 28d ago</text>
+<text x="646" y="198" class="t bo" font-size="13" fill="#ffffff">S1:E4 · updated 29d ago</text>
 <text x="646" y="217" class="t" font-size="12" fill="#9aa4ab">No description yet</text>
 </svg>
