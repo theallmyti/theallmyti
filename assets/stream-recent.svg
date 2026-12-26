@@ -4,35 +4,35 @@
 <text x="840" y="36" text-anchor="end" class="t" font-size="12" fill="#9aa4ab">github.com/theallmyti</text>
 
 <clipPath id="cg0r"><rect x="20" y="56" width="194" height="112" rx="8"/></clipPath>
-<linearGradient id="g0r" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8e1b3a"/><stop offset="1" stop-color="#d9480f"/></linearGradient>
-<g clip-path="url(#cg0r)"><rect x="20" y="56" width="194" height="112" fill="url(#g0r)"/><circle cx="154" cy="148" r="44" fill="#d9480f" fill-opacity=".55"/><circle cx="174" cy="100" r="18" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2"/><circle cx="174" cy="100" r="36" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2"/><circle cx="174" cy="100" r="56" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2"/><circle cx="174" cy="100" r="78" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2"/>
+<linearGradient id="g0r" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6a2bd9"/><stop offset="1" stop-color="#c2185b"/></linearGradient>
+<g clip-path="url(#cg0r)"><rect x="20" y="56" width="194" height="112" fill="url(#g0r)"/><circle cx="147" cy="148" r="44" fill="#c2185b" fill-opacity=".55"/><circle cx="119" cy="94" r="18" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2"/><circle cx="119" cy="94" r="36" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2"/><circle cx="119" cy="94" r="56" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2"/><circle cx="119" cy="94" r="78" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2"/>
 <rect x="20" y="118" width="194" height="50" fill="#000" fill-opacity=".25"/></g>
 
-<text x="32" y="154" class="d" font-size="20" fill="#ffffff">TOSHOKAN-RELEASES</text>
+<text x="32" y="154" class="d" font-size="34" fill="#ffffff">VITALS</text>
 <rect x="20" y="174" width="194" height="4" rx="2" fill="#3a3f44"/>
 <rect x="20" y="174" width="194" height="4" rx="2" fill="#F26B1D"/>
 <text x="20" y="198" class="t bo" font-size="13" fill="#ffffff">S1:E1 · updated today</text>
-<text x="20" y="217" class="t" font-size="12" fill="#9aa4ab">Signed Toshokan app releases…</text>
+<text x="20" y="217" class="t" font-size="12" fill="#9aa4ab">No description yet</text>
 <clipPath id="cg1r"><rect x="228" y="56" width="194" height="112" rx="8"/></clipPath>
-<linearGradient id="g1r" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6a2bd9"/><stop offset="1" stop-color="#c2185b"/></linearGradient>
-<g clip-path="url(#cg1r)"><rect x="228" y="56" width="194" height="112" fill="url(#g1r)"/><circle cx="355" cy="148" r="44" fill="#c2185b" fill-opacity=".55"/><circle cx="327" cy="94" r="18" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2"/><circle cx="327" cy="94" r="36" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2"/><circle cx="327" cy="94" r="56" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2"/><circle cx="327" cy="94" r="78" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2"/>
+<linearGradient id="g1r" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c9a227"/><stop offset="1" stop-color="#d9480f"/></linearGradient>
+<g clip-path="url(#cg1r)"><rect x="228" y="56" width="194" height="112" fill="url(#g1r)"/><circle cx="366" cy="148" r="44" fill="#d9480f" fill-opacity=".55"/><circle cx="329" cy="66" r="18" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2"/><circle cx="329" cy="66" r="36" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2"/><circle cx="329" cy="66" r="56" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2"/><circle cx="329" cy="66" r="78" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2"/>
 <rect x="228" y="118" width="194" height="50" fill="#000" fill-opacity=".25"/></g>
 
-<text x="240" y="154" class="d" font-size="34" fill="#ffffff">VITALS</text>
+<text x="240" y="154" class="d" font-size="24" fill="#ffffff">MANGA-TOSHOKAN</text>
 <rect x="228" y="174" width="194" height="4" rx="2" fill="#3a3f44"/>
 <rect x="228" y="174" width="194" height="4" rx="2" fill="#F26B1D"/>
 <text x="228" y="198" class="t bo" font-size="13" fill="#ffffff">S1:E2 · updated today</text>
-<text x="228" y="217" class="t" font-size="12" fill="#9aa4ab">No description yet</text>
+<text x="228" y="217" class="t" font-size="12" fill="#9aa4ab">A lightweight manga tracking…</text>
 <clipPath id="cg2r"><rect x="437" y="56" width="194" height="112" rx="8"/></clipPath>
-<linearGradient id="g2r" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c9a227"/><stop offset="1" stop-color="#d9480f"/></linearGradient>
-<g clip-path="url(#cg2r)"><rect x="437" y="56" width="194" height="112" fill="url(#g2r)"/><circle cx="575" cy="148" r="44" fill="#d9480f" fill-opacity=".55"/><circle cx="538" cy="66" r="18" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2"/><circle cx="538" cy="66" r="36" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2"/><circle cx="538" cy="66" r="56" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2"/><circle cx="538" cy="66" r="78" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2"/>
+<linearGradient id="g2r" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8e1b3a"/><stop offset="1" stop-color="#d9480f"/></linearGradient>
+<g clip-path="url(#cg2r)"><rect x="437" y="56" width="194" height="112" fill="url(#g2r)"/><circle cx="571" cy="148" r="44" fill="#d9480f" fill-opacity=".55"/><circle cx="591" cy="100" r="18" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2"/><circle cx="591" cy="100" r="36" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2"/><circle cx="591" cy="100" r="56" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2"/><circle cx="591" cy="100" r="78" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2"/>
 <rect x="437" y="118" width="194" height="50" fill="#000" fill-opacity=".25"/></g>
 
-<text x="449" y="154" class="d" font-size="24" fill="#ffffff">MANGA-TOSHOKAN</text>
+<text x="449" y="154" class="d" font-size="20" fill="#ffffff">TOSHOKAN-RELEASES</text>
 <rect x="437" y="174" width="194" height="4" rx="2" fill="#3a3f44"/>
 <rect x="437" y="174" width="194" height="4" rx="2" fill="#F26B1D"/>
 <text x="437" y="198" class="t bo" font-size="13" fill="#ffffff">S1:E3 · updated today</text>
-<text x="437" y="217" class="t" font-size="12" fill="#9aa4ab">A lightweight manga tracking…</text>
+<text x="437" y="217" class="t" font-size="12" fill="#9aa4ab">Signed Toshokan app releases…</text>
 <clipPath id="cg3r"><rect x="646" y="56" width="194" height="112" rx="8"/></clipPath>
 <linearGradient id="g3r" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8e1b3a"/><stop offset="1" stop-color="#d9480f"/></linearGradient>
 <g clip-path="url(#cg3r)"><rect x="646" y="56" width="194" height="112" fill="url(#g3r)"/><circle cx="763" cy="148" r="44" fill="#d9480f" fill-opacity=".55"/><circle cx="768" cy="92" r="18" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2"/><circle cx="768" cy="92" r="36" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2"/><circle cx="768" cy="92" r="56" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2"/><circle cx="768" cy="92" r="78" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2"/>
